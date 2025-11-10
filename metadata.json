@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Shorts Game Reviewer with Editing Capabilities",
+  "description": "An AI-powered tool to generate and edit concise, informative scripts for YouTube Shorts game reviews using Gemini with Google Search grounding for up-to-date information.",
+  "requestFramePermissions": []
+}
